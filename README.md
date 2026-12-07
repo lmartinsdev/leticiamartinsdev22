@@ -2,7 +2,7 @@
 
 <p align="right"><a href="README.md">English</a> · <b>Português</b></p>
 
-TROQUE: Student / Developer at Ciência da Computação, focused on **TROQUE: sua área** and **TROQUE: sua especialidade**.
+TROQUE: Student / Developer at SUA INSTITUIÇÃO, focused on **TROQUE: sua área** and **TROQUE: sua especialidade**.
 
 TROQUE: escreva aqui, com suas palavras, 2 frases sobre o que te atrai em software e como você aprende.
 
